@@ -1,0 +1,11 @@
+Welcome to the to-brainhack-2018 wiki!
+
+We are going to try to use this page to keep track of the BrainHack progress and projects this year.
+
+## Projects
+
+Go to this page to submit a project!
+
+Remember: FREE REGISTRATION for those who submit the first 5 project ideas! 
+
+Feel free to contact erin.w.dickie@gmail.com for help editing this page 
