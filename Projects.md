@@ -7,3 +7,5 @@ Please include:
 * your name and the names of your project's team
   * include your brainhack.slack.com handle is you have one!
 * let us know if you need anything from us!
+
+After suggesting a project. Use discount code "PROJECTPITCH" to receive free registration to the event!
