@@ -14,11 +14,27 @@ After suggesting a project. Use discount code "PROJECTPITCH" to receive free reg
 
 
 
-
-
 ### PROJECT: Converting Partial Least Squares (PLS) Software from Matlab to Python
 
-Team Members: Amanda Easson, [please add your name if you're interested!]
+Team Members: Amanda Easson, John Griffiths [please add your name if you're interested!]
 
 Description: The partial least squares (PLS) software that was developed by Dr. Randy McIntosh and colleagues at the Rotman Research Institute at Baycrest is currently implemented in Matlab. The aim of this project is to convert the PLS functions to Python. The core PLS functions have already been converted to Python; thus, during the Toronto Brainhack, we will work on converting the other functions to Python and writing additional scripts and tutorials to teach the neuroscience community how to use PLS and visualize their results. 
+
+
+
+
+### PROJECT: Cog psych experiments with Muse EEG for NeuroBRITE 
+
+Team Members: John Griffiths, Derek Beaton  [please add your name if you're interested!]
+
+NeuroBRITE is an outreach program run by the Rotman Research Institute at Baycrest, with the aim of introducing final year high school students to cognitive neuroscience and scientific computing. Students will design, conduct, and analyze EEG-based psychological experiments on the theme of cognitive ageing.
+
+The aim of this brainhack project is to develop two parts of the NeuroBRITE curriculum:
+
+1.  Implementation + testing of several cog psych experimental paradigms in the areas of memory, executive function, and perception for use with muse EEG. 
+
+2. Development of didactic introductory+intermediate material for students and teachers. 
+
+For 1), stimulus presentation and experiment control will be psychopy-based, building off the excellent examples in [muse-lsl](https://github.com/alexandrebarachant/muse-lsl) python library. Off-line data analyses shall be implemented using a combination of Python and R tools. 
+
 
