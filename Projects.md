@@ -25,7 +25,7 @@ Description: The partial least squares (PLS) software that was developed by Dr. 
 
 ### PROJECT: Cog psych experiments with Muse EEG for NeuroBRITE 
 
-Team Members: John Griffiths, Derek Beaton  [please add your name if you're interested!]
+Team Members: John Griffiths, Derek Beaton, Amanda Easson  [please add your name if you're interested!]
 
 NeuroBRITE is an outreach program run by the Rotman Research Institute at Baycrest, with the aim of introducing final year high school students to cognitive neuroscience and scientific computing. Students will design, conduct, and analyze EEG-based psychological experiments on the theme of cognitive ageing.
 
