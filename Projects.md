@@ -12,6 +12,12 @@ Need inspiration? Some examples of previous BrainHack projects are posted on [br
 
 After suggesting a project. Use discount code "PROJECTPITCH" to receive free registration to the event!
 
+### PROJECT: Quasi Periodic Pattern extraction code in Python.
+ 
+Team Members: Sadia Shakil [please add your name if you're interested!]
+
+Description: Quasi periodic patterns (QPPs) were discovered by Dr. Shella keilholz group and are studied to understand the neural basis of functional connectivity in intrinsic brain functionality. This project will code its algorithm in Python. The project will also look at the contribution of QPPs by finding the functional connectivity before and after the regression of these patterns. Mainly, QPP code already available in MATLAB by Dr. Keilhoz’s group will be converted to Python.
+
 ### PROJECT : Visual Quality Control of Neuroimaging data
 
 Team : [Pradeep Reddy Raamana](https://github.com/raamana), and Everyone interested (please add your name here).
