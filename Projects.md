@@ -12,6 +12,15 @@ Need inspiration? Some examples of previous BrainHack projects are posted on [br
 
 After suggesting a project. Use discount code "PROJECTPITCH" to receive free registration to the event!
 
+### PROJECT : Visual Quality Control of Neuroimaging data
+
+Team : [Pradeep Reddy Raamana](https://github.com/raamana), and Everyone interested (please add your name here).
+
+Description: [check here](https://github.com/raamana/visualqc/blob/master/README.rst)
+
+Code : [check here](https://github.com/raamana/visualqc)
+
+Ideas for contribution : [check here](https://github.com/raamana/visualqc/blob/master/CONTRIBUTING_IDEAS_SUGGESTIONS.rst)
 
 
 ### PROJECT: Converting Partial Least Squares (PLS) Software from Matlab to Python
