@@ -7,3 +7,9 @@ Please include
 * A sentence or two about what you'd like to learn more about
 * Let us know if you need anything from us!
 
+
+### Request: R for High Performance Computing (HPC)
+ 
+By: Derek Beaton
+
+I'd like to know more about how to use R on HPC systems. More specifically R, parallel computing packages, imaging packages, and the CAC system.
