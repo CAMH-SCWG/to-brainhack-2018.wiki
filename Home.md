@@ -9,3 +9,7 @@ We are going to try to use this page to keep track of the BrainHack progress and
 Remember: FREE REGISTRATION for those who submit the first 5 project ideas! 
 
 Feel free to contact erin.w.dickie@gmail.com for help editing this page 
+
+## [Requests](Requests)
+
+[Go to this page](Requests) to submit requests for topics you'd like to hear or learn more about while at BrainHackTO. 
