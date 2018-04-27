@@ -13,3 +13,7 @@ Feel free to contact erin.w.dickie@gmail.com for help editing this page
 ## [Requests](Requests)
 
 [Go to this page](Requests) to submit requests for topics you'd like to hear or learn more about while at BrainHackTO. 
+
+## Resources
+
+Check out [Neurolinks](https://brainhack101.github.io/neurolinks/) for links to tons of tutorials and tools!
