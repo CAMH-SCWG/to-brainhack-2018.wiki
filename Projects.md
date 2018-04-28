@@ -12,6 +12,32 @@ Need inspiration? Some examples of previous BrainHack projects are posted on [br
 
 After suggesting a project. Use discount code "PROJECTPITCH" to receive free registration to the event! **Note:** some of our seasoned BrainHackers have decided to give up their free registration prize so that more can be available this year! **Therefore, the "PROJECTPITCH" discount is still available for use!**
 
+
+
+### PROJECT: Thalamocortical neural field models of EEG data in tensorflow
+
+Team Members:  John Griffiths, Rabiya Noori, Daniel Park, Jeremie Lefebvre [please add your name if you're interested!]
+
+The aim of this project is to implement a relatively simple physiological model of macro-scale neural dynamics generating EEG signals in tensorflow. 
+
+*Objectives:*
+
+- Implement (in python) the robinson thalamocortical neural field model (spectral-domain variant)  
+- make jupyter notebook widgets for interactively exploring depandence of model outputs on parameter values  
+- Implement model fitting & parameter estimation using `tensorflow` / `scipy.optimize` / `scikit.optimize`  
+- Derive mathematically the equivalent analytic spectral form for an alternative model formulation (with wilson-cowan equations) 
+ 
+
+The github repository for this project is [here](https://github.com/Lefebvrelab/SpectralNeuralModels). See [here](https://github.com/Lefebvrelab/SpectralNeuralModels/blob/master/scratch/robinson_spectral_model_notes.ipynb) for some initial notes and code sketches.
+
+*We are looking for additional recruits with experience and/or interest in: `python`, `tensorflow`, `neurophysiological modelling`, and `M/EEG data analysis`.* 
+
+
+
+
+
+
+
 ### PROJECT: Quasi Periodic Pattern extraction code in Python.
  
 Team Members: Sadia Shakil [please add your name if you're interested!]
