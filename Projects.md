@@ -102,3 +102,19 @@ Description: Our goal with MARINeR is to have a comprehensive neuroimaging multi
 All code is in R or dependent on R packages that interface with other languages (e.g., Rcpp, reticulate). Package development and progress can be seen here: https://github.com/derekbeaton/MARINeR
 
 If you're interested in helping or learning more about R, neuroimaging, and multivariate analyses just find us at BrainHack or let us know on the following brainhack Slack channels: #brainhack-toronto, #bhg-rstats, #mariner
+
+
+### PROJECT: NeurosynthRecommendR: A semantic analysis and recommendation engine for fMRI literature based on Neurosynth.
+
+Team Members: [Fahd Alhazmi](http://github.com/fahd09), Derek Beaton, [Perhaps you?!]
+
+We analyzed the [multivariate semantic structure of abstracts in Neurosynth](https://onlinelibrary.wiley.com/doi/abs/10.1002/hbm.24038) and found that there are six primary domains of the functional neuroimaging literature, each with their own preferred reported brain regions. All of the code is available [here](https://github.com/fahd09/neurosynth_semantic_map). One of the features we developed was a [recommendation engine](https://neurosanity.shinyapps.io/NeurosynthRecommendR/), that allows for the exploration of the fMRI literature. We are hoping to extend this work in a variety of ways:
+
+* Broader search to incorporate more of the neuroscience and psychology literature
+
+* Allow for more advanced semantic analyses through the use of full terms and n-grams
+
+* Create a prediction module which suggests where a new paper was submitted to or should be submitted
+
+* Update and add features to the recommendation interface (e.g., tabular output instead of a download)
+
