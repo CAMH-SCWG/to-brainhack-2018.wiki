@@ -26,7 +26,7 @@ Areas of interest: _deep learning_ and general machine learning (classification,
 
 ### PROJECT: Thalamocortical neural field models of EEG data in tensorflow
 
-Team Members:  John Griffiths, Rabiya Noori, Daniel Park, Jeremie Lefebvre [please add your name if you're interested!]
+Team Members:  John Griffiths, Rabiya Noori, Daniel Park, Jeremie Lefebvre, Ayda Ghahremani [please add your name if you're interested!]
 
 The aim of this project is to implement a relatively simple physiological model of macro-scale neural dynamics generating EEG signals in tensorflow. 
 
