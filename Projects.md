@@ -60,7 +60,7 @@ Code : [check here](https://github.com/raamana/visualqc)
 
 Ideas for contribution : [check here](https://github.com/raamana/visualqc/blob/master/CONTRIBUTING_IDEAS_SUGGESTIONS.rst)
 
-Areas of interest: neuroimaging (various modalities: functional and structural), machine learning (outlier detection), image processing (quality metrics), visualization, user experience and Python.
+Areas of interest: neuroimaging (various modalities: functional and structural), machine learning (outlier detection), quality control, image processing (quality metrics), visualization, user experience and Python.
 
 
 ### PROJECT: Converting Partial Least Squares (PLS) Software from Matlab to Python
