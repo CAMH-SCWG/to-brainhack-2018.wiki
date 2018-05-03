@@ -118,3 +118,17 @@ We analyzed the [multivariate semantic structure of abstracts in Neurosynth](htt
 
 * Update and add features to the recommendation interface (e.g., tabular output instead of a download)
 
+
+
+### PROJECT: Brainlab's pipeline for lesion segmentation and volumetrics (HyperMatter)
+
+Team Members: Maged Goubran, Hassan Akhavein, Edward Entiri 
+
+* Sub acute ischemic stroke segmentation
+* White matter hyperintensities segmentation
+* Brain extraction and cerebellum removal
+* Hippocampal segmentation
+* Ventricle segmentation
+* Volumetrics
+
+
